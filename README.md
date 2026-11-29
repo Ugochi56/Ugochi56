@@ -2,9 +2,9 @@
 
 # Ugochukwu Ofuzor
 
-**Fullstack Software Developer · AI Engineer · Quantitative Systems**
+**Backend & Systems Engineer · AI & Cybersecurity**
 
-Building live algorithmic trading engines, low-latency system utilities, and ML-backed infrastructure.
+Building high-performance system utilities, production ML pipelines, and network security tools.
 
 <p>
   <a href="./Ofuzor_Ugochukwu_Ikechukwu_Backend-CV.pdf">
@@ -31,38 +31,38 @@ Building live algorithmic trading engines, low-latency system utilities, and ML-
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>📈 <a href="https://github.com/Ugochi56/Parallax">Parallax</a> <sub><i>(Public core of <b>NEXUS</b>)</i></sub></h4>
-      <p>Automated Gold trading system running live on AWS for <b>1+ year</b>. Uses an AI filter to block bad trades, pauses around major market news, and passes <b>57 automated tests</b>.</p>
+      <h4>🧠 <a href="https://github.com/Ugochi56/Parallax">Parallax</a> <sub><i>(Public core of <b>NEXUS</b>)</i></sub></h4>
+      <p>Real-time ML decision & risk-guardrail engine (<code>XAU/USD</code>) running live on AWS for <b>1+ year</b>. Filters signals with a 300-tree ML model, enforces automated circuit breakers, and passes <b>57 automated tests</b>.</p>
       <p><code>Python</code> <code>Machine Learning</code> <code>Next.js</code> <code>AWS</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>⚖️ <a href="https://github.com/Ugochi56/Meridian-Multi-Pair-Bot">Meridian FX</a></h4>
-      <p>Multi-currency Forex trading bot that scans <b>378 currency pairs</b> to find price gaps, manages risk automatically, and trails stop-losses as profits grow.</p>
-      <p><code>Python</code> <code>Quant Finance</code> <code>MetaTrader 5</code></p>
+      <h4>⚡ <a href="https://github.com/Ugochi56/storageclear">StorageClear</a></h4>
+      <p>Low-level Windows systems & Win32 Registry utility that maps storage, removes duplicates, and purges orphaned app entries — scanning <b>500,000+ files (400+ GB) in under 3 seconds</b>.</p>
+      <p><code>Python</code> <code>Win32 API</code> <code>Windows Registry</code> <code>CLI / TUI</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>⚡ <a href="https://github.com/Ugochi56/storageclear">StorageClear</a></h4>
-      <p>Windows disk cleanup utility that maps storage, finds duplicates, and removes broken app entries — scanning <b>500,000+ files (400+ GB) in under 3 seconds</b>.</p>
-      <p><code>Python</code> <code>Win32 API</code> <code>CLI / TUI</code></p>
+      <h4>🛡️ <a href="https://github.com/Ugochi56/PacketReaper">PacketReaper</a></h4>
+      <p>Linux network security utility for live subnet discovery, MAC vendor lookup, and <b>full-duplex ARP spoofing</b> with automated IP forwarding and NAT routing.</p>
+      <p><code>Python</code> <code>Linux Networking</code> <code>TCP/IP</code> <code>Security</code></p>
     </td>
     <td width="50%" valign="top">
-      <h4>📷 <a href="https://github.com/Ugochi56/Lumina">Lumina</a> &nbsp;·&nbsp; 🛡️ <a href="https://github.com/Ugochi56/PacketReaper">PacketReaper</a></h4>
-      <p><b>Lumina:</b> AI photo enhancer combining <b>3 AI models</b> with cloud storage.<br/>
-      <b>PacketReaper:</b> Linux network tool for live device discovery and traffic analysis.</p>
-      <p><code>TypeScript</code> <code>React</code> <code>AI</code> <code>Linux</code></p>
+      <h4>📷 <a href="https://github.com/Ugochi56/Lumina">Lumina</a> &nbsp;·&nbsp; ⚖️ <a href="https://github.com/Ugochi56/Meridian-Multi-Pair-Bot">Meridian FX</a></h4>
+      <p><b>Lumina:</b> Full-stack AI photo enhancer orchestrating <b>3 AI models</b> with cloud storage.<br/>
+      <b>Meridian FX:</b> Multi-pair trading engine scanning <b>378 currency pairs</b> with automated risk controls.</p>
+      <p><code>TypeScript</code> <code>React</code> <code>AI Pipelines</code> <code>Quant</code></p>
     </td>
   </tr>
 </table>
 
 ---
 
-### 🔨 What I'm Building Now
+### 🔨 What I'm Focused On Now
 
-> **[QuantLab](https://github.com/Ugochi56/QuantLab)** — Python toolkit for researching `S&P 100` stocks with fast local data caching. Next up: simulations, risk metrics, portfolio optimization, and options pricing.
+> **AI × Cybersecurity** — Bridging production ML engineering with systems and network security: anomaly detection, AI guardrails, and secure backend infrastructure.
 
-> **NEXUS *(Private Production)*** — Live automated gold trading platform running in production. *Demo / walkthrough available on request.*
+> **[QuantLab](https://github.com/Ugochi56/QuantLab) & NEXUS *(Private)*** — Ongoing live automated systems and Python research tooling. *Architecture walkthrough available on request.*
 
 ---
 
@@ -80,5 +80,5 @@ Building live algorithmic trading engines, low-latency system utilities, and ML-
   <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/AWS_EC2-FF9900?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS EC2" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/MetaTrader_5-008000?style=flat-square&logo=metatrader5&logoColor=white" alt="MetaTrader 5" />
+  <img src="https://img.shields.io/badge/Win32_API-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Win32 API" />
 </p>
