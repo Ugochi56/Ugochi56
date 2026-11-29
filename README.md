@@ -44,7 +44,7 @@ Building high-performance system utilities, production ML pipelines, and network
   <tr>
     <td width="50%" valign="top">
       <h4>🛡️ <a href="https://github.com/Ugochi56/PacketReaper">PacketReaper</a></h4>
-      <p>Linux network security utility for live subnet discovery, MAC vendor lookup, and <b>full-duplex ARP spoofing</b> with automated IP forwarding and NAT routing.</p>
+      <p>Linux network security & auditing utility for live subnet discovery, MAC vendor identification, and controlled traffic analysis with automated IP forwarding and NAT routing.</p>
       <p><code>Python</code> <code>Linux Networking</code> <code>TCP/IP</code> <code>Security</code></p>
     </td>
     <td width="50%" valign="top">
