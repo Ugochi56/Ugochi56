@@ -1,119 +1,141 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="56" viewBox="0 0 840 56" role="img" aria-label="Core Tech Stack">
-  <defs>
-    <linearGradient id="fade-left" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0D1117" stop-opacity="1" />
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
-    </linearGradient>
-    <linearGradient id="fade-right" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#0D1117" stop-opacity="0" />
-      <stop offset="100%" stop-color="#0D1117" stop-opacity="1" />
-    </linearGradient>
-    <style>
-      .track {
-        animation: marquee 24s linear infinite;
+<svg xmlns="http://www.w3.org/2000/svg" width="836" height="116" viewBox="0 0 836 116" role="img" aria-label="Core Tech Stack">
+  <style>
+    .card-bg {
+      fill: #0D1117;
+      stroke: #30363D;
+      stroke-width: 1;
+    }
+    .pill {
+      fill: #161B22;
+      stroke: #30363D;
+      stroke-width: 1;
+    }
+    .label {
+      fill: #E6EDF3;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      text-anchor: middle;
+      dominant-baseline: central;
+    }
+    .item {
+      opacity: 0;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: popIn 0.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @keyframes popIn {
+      0% {
+        opacity: 0;
+        transform: translateY(8px) scale(0.92);
       }
-      @keyframes marquee {
-        0%   { transform: translateX(0px); }
-        100% { transform: translateX(-1680px); }
+      100% {
+        opacity: 1;
+        transform: translateY(0) scale(1);
       }
-      .pill {
-        fill: #161B22;
-        stroke: #30363D;
-        stroke-width: 1;
-      }
-      .label {
-        fill: #E6EDF3;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
-        font-size: 13px;
-        font-weight: 600;
-        text-anchor: middle;
-        dominant-baseline: central;
-      }
-    </style>
+    }
+    .d1  { animation-delay: 0.05s; }
+    .d2  { animation-delay: 0.11s; }
+    .d3  { animation-delay: 0.17s; }
+    .d4  { animation-delay: 0.23s; }
+    .d5  { animation-delay: 0.29s; }
+    .d6  { animation-delay: 0.35s; }
+    .d7  { animation-delay: 0.41s; }
+    .d8  { animation-delay: 0.47s; }
+    .d9  { animation-delay: 0.53s; }
+    .d10 { animation-delay: 0.59s; }
+    .d11 { animation-delay: 0.65s; }
+    .d12 { animation-delay: 0.71s; }
+  </style>
 
-    <g id="stack-row">
-      <!-- 1. Python -->
-      <g transform="translate(0, 10)">
-        <rect class="pill" width="128" height="36" rx="8" />
-        <circle cx="18" cy="18" r="5" fill="#3776AB" />
-        <text class="label" x="72" y="18">Python</text>
-      </g>
-      <!-- 2. C++ -->
-      <g transform="translate(140, 10)">
-        <rect class="pill" width="128" height="36" rx="8" />
-        <circle cx="18" cy="18" r="5" fill="#00599C" />
-        <text class="label" x="72" y="18">C++</text>
-      </g>
-      <!-- 3. TypeScript -->
-      <g transform="translate(280, 10)">
-        <rect class="pill" width="128" height="36" rx="8" />
-        <circle cx="18" cy="18" r="5" fill="#3178C6" />
-        <text class="label" x="72" y="18">TypeScript</text>
-      </g>
-      <!-- 4. JavaScript -->
-      <g transform="translate(420, 10)">
-        <rect class="pill" width="128" height="36" rx="8" />
-        <circle cx="18" cy="18" r="5" fill="#F7DF1E" />
-        <text class="label" x="72" y="18">JavaScript</text>
-      </g>
-      <!-- 5. Scikit-Learn -->
-      <g transform="translate(560, 10)">
-        <rect class="pill" width="128" height="36" rx="8" />
-        <circle cx="18" cy="18" r="5" fill="#F7931E" />
-        <text class="label" x="72" y="18">Scikit-Learn</text>
-      </g>
-      <!-- 6. Pandas -->
-      <g transform="translate(700, 10)">
-        <rect class="pill" width="128" height="36" rx="8" />
-        <circle cx="18" cy="18" r="5" fill="#8B5CF6" />
-        <text class="label" x="72" y="18">Pandas</text>
-      </g>
-      <!-- 7. NumPy -->
-      <g transform="translate(840, 10)">
-        <rect class="pill" width="128" height="36" rx="8" />
-        <circle cx="18" cy="18" r="5" fill="#4DABCF" />
-        <text class="label" x="72" y="18">NumPy</text>
-      </g>
-      <!-- 8. Next.js -->
-      <g transform="translate(980, 10)">
-        <rect class="pill" width="128" height="36" rx="8" />
-        <circle cx="18" cy="18" r="5" fill="#FFFFFF" />
-        <text class="label" x="72" y="18">Next.js</text>
-      </g>
-      <!-- 9. FastAPI -->
-      <g transform="translate(1120, 10)">
-        <rect class="pill" width="128" height="36" rx="8" />
-        <circle cx="18" cy="18" r="5" fill="#009688" />
-        <text class="label" x="72" y="18">FastAPI</text>
-      </g>
-      <!-- 10. AWS EC2 -->
-      <g transform="translate(1260, 10)">
-        <rect class="pill" width="128" height="36" rx="8" />
-        <circle cx="18" cy="18" r="5" fill="#FF9900" />
-        <text class="label" x="72" y="18">AWS EC2</text>
-      </g>
-      <!-- 11. Linux -->
-      <g transform="translate(1400, 10)">
-        <rect class="pill" width="128" height="36" rx="8" />
-        <circle cx="18" cy="18" r="5" fill="#FCC624" />
-        <text class="label" x="72" y="18">Linux</text>
-      </g>
-      <!-- 12. MetaTrader 5 -->
-      <g transform="translate(1540, 10)">
-        <rect class="pill" width="128" height="36" rx="8" />
-        <circle cx="18" cy="18" r="5" fill="#2EA043" />
-        <text class="label" x="72" y="18">MetaTrader 5</text>
-      </g>
+  <!-- Outer Card Container (matches GitHub Dark Streak Card) -->
+  <rect class="card-bg" x="0.5" y="0.5" width="835" height="115" rx="8" />
+
+  <!-- Row 1 -->
+  <g transform="translate(16, 16)">
+    <g class="item d1">
+      <rect class="pill" width="124" height="36" rx="7" />
+      <circle cx="17" cy="18" r="4.5" fill="#3776AB" />
+      <text class="label" x="70" y="18">Python</text>
     </g>
-  </defs>
-
-  <!-- Animated Seamless Marquee -->
-  <g class="track">
-    <use href="#stack-row" x="0" />
-    <use href="#stack-row" x="1680" />
+  </g>
+  <g transform="translate(152, 16)">
+    <g class="item d2">
+      <rect class="pill" width="124" height="36" rx="7" />
+      <circle cx="17" cy="18" r="4.5" fill="#00599C" />
+      <text class="label" x="70" y="18">C++</text>
+    </g>
+  </g>
+  <g transform="translate(288, 16)">
+    <g class="item d3">
+      <rect class="pill" width="124" height="36" rx="7" />
+      <circle cx="17" cy="18" r="4.5" fill="#3178C6" />
+      <text class="label" x="70" y="18">TypeScript</text>
+    </g>
+  </g>
+  <g transform="translate(424, 16)">
+    <g class="item d4">
+      <rect class="pill" width="124" height="36" rx="7" />
+      <circle cx="17" cy="18" r="4.5" fill="#F7DF1E" />
+      <text class="label" x="70" y="18">JavaScript</text>
+    </g>
+  </g>
+  <g transform="translate(560, 16)">
+    <g class="item d5">
+      <rect class="pill" width="124" height="36" rx="7" />
+      <circle cx="17" cy="18" r="4.5" fill="#F7931E" />
+      <text class="label" x="70" y="18">Scikit-Learn</text>
+    </g>
+  </g>
+  <g transform="translate(696, 16)">
+    <g class="item d6">
+      <rect class="pill" width="124" height="36" rx="7" />
+      <circle cx="17" cy="18" r="4.5" fill="#8B5CF6" />
+      <text class="label" x="70" y="18">Pandas</text>
+    </g>
   </g>
 
-  <!-- Soft Edge Fades -->
-  <rect x="0" y="0" width="64" height="56" fill="url(#fade-left)" />
-  <rect x="776" y="0" width="64" height="56" fill="url(#fade-right)" />
+  <!-- Row 2 -->
+  <g transform="translate(16, 64)">
+    <g class="item d7">
+      <rect class="pill" width="124" height="36" rx="7" />
+      <circle cx="17" cy="18" r="4.5" fill="#4DABCF" />
+      <text class="label" x="70" y="18">NumPy</text>
+    </g>
+  </g>
+  <g transform="translate(152, 64)">
+    <g class="item d8">
+      <rect class="pill" width="124" height="36" rx="7" />
+      <circle cx="17" cy="18" r="4.5" fill="#FFFFFF" />
+      <text class="label" x="70" y="18">Next.js</text>
+    </g>
+  </g>
+  <g transform="translate(288, 64)">
+    <g class="item d9">
+      <rect class="pill" width="124" height="36" rx="7" />
+      <circle cx="17" cy="18" r="4.5" fill="#009688" />
+      <text class="label" x="70" y="18">FastAPI</text>
+    </g>
+  </g>
+  <g transform="translate(424, 64)">
+    <g class="item d10">
+      <rect class="pill" width="124" height="36" rx="7" />
+      <circle cx="17" cy="18" r="4.5" fill="#FF9900" />
+      <text class="label" x="70" y="18">AWS EC2</text>
+    </g>
+  </g>
+  <g transform="translate(560, 64)">
+    <g class="item d11">
+      <rect class="pill" width="124" height="36" rx="7" />
+      <circle cx="17" cy="18" r="4.5" fill="#FCC624" />
+      <text class="label" x="70" y="18">Linux</text>
+    </g>
+  </g>
+  <g transform="translate(696, 64)">
+    <g class="item d12">
+      <rect class="pill" width="124" height="36" rx="7" />
+      <circle cx="17" cy="18" r="4.5" fill="#2EA043" />
+      <text class="label" x="70" y="18">MetaTrader 5</text>
+    </g>
+  </g>
 </svg>
