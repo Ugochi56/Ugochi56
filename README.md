@@ -5,8 +5,7 @@
 [📄 Download my Resume / CV](./Ofuzor_Ugochukwu_Ikechukwu_Backend-CV.pdf) · [📫 uofuzor72@gmail.com](mailto:uofuzor72@gmail.com)
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Ugochi56&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="Ugochi56's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ugochi56&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=Ugochi56&theme=tokyonight&hide_border=true" alt="Ugochi56's GitHub Streak Stats" />
 </p>
 
 ---
