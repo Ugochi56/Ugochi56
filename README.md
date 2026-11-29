@@ -26,48 +26,32 @@ Building live algorithmic trading engines, low-latency system utilities, and ML-
 
 ---
 
-### 🏆 What I've Built — & The Numbers Behind It
+### 🏆 What I've Built
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h4>📈 <a href="https://github.com/Ugochi56/Parallax">Parallax</a> <sub><i>(Public core of <b>NEXUS</b>)</i></sub></h4>
-      <p>Live <code>XAU/USD</code> quantitative trading & risk engine on MetaTrader 5 (AWS EC2 + Next.js 14 ops dashboard).</p>
-      <ul>
-        <li><b>1+ year</b> continuous live production operation</li>
-        <li><b>4-TF</b> state sync (<code>M5 / M15 / H1 / H4</code>) + 3-tier macro blackouts</li>
-        <li><b>21-feature</b> Purged Walk-Forward CV (300-tree RF gatekeeper)</li>
-        <li><b>57</b> automated passing tests</li>
-      </ul>
-      <p><code>Python</code> <code>MT5 IPC</code> <code>Scikit-Learn</code> <code>Next.js</code> <code>AWS EC2</code></p>
+      <p>Automated Gold trading system running live on AWS for <b>1+ year</b>. Uses an AI filter to block bad trades, pauses around major market news, and passes <b>57 automated tests</b>.</p>
+      <p><code>Python</code> <code>Machine Learning</code> <code>Next.js</code> <code>AWS</code></p>
     </td>
     <td width="50%" valign="top">
       <h4>⚖️ <a href="https://github.com/Ugochi56/Meridian-Multi-Pair-Bot">Meridian FX</a></h4>
-      <p>Multi-pair quantitative FX engine combining directional trend following and market-neutral statistical arbitrage.</p>
-      <ul>
-        <li>Scans <b>378</b> pair combinations for Engle-Granger cointegration (<code>p ≤ 0.05</code>)</li>
-        <li>Online <b>Kalman Filter</b> hedge ratio estimation (β)</li>
-        <li><b>5-factor</b> quality gate (<code>≥ 65/100</code>) + Expanding Ladder SL/TP</li>
-      </ul>
-      <p><code>Python</code> <code>Kalman Filter</code> <code>Stat-Arb</code> <code>MetaTrader 5</code></p>
+      <p>Multi-currency Forex trading bot that scans <b>378 currency pairs</b> to find price gaps, manages risk automatically, and trails stop-losses as profits grow.</p>
+      <p><code>Python</code> <code>Quant Finance</code> <code>MetaTrader 5</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>⚡ <a href="https://github.com/Ugochi56/storageclear">StorageClear</a></h4>
-      <p>Ultra-high-speed Windows CLI/TUI disk space analyzer & zero-dependency Win32 Ghost Software Cleaner.</p>
-      <ul>
-        <li>Traverses <b>500,000+ files / 400+ GB in &lt; 3s</b></li>
-        <li>Non-blocking iterative DFS with junction-loop guards</li>
-        <li><b>O(1)</b> constant-time TUI navigation</li>
-      </ul>
-      <p><code>Python</code> <code>Win32 API</code> <code>TUI</code> <code>Performance</code></p>
+      <p>Windows disk cleanup utility that maps storage, finds duplicates, and removes broken app entries — scanning <b>500,000+ files (400+ GB) in under 3 seconds</b>.</p>
+      <p><code>Python</code> <code>Win32 API</code> <code>CLI / TUI</code></p>
     </td>
     <td width="50%" valign="top">
       <h4>📷 <a href="https://github.com/Ugochi56/Lumina">Lumina</a> &nbsp;·&nbsp; 🛡️ <a href="https://github.com/Ugochi56/PacketReaper">PacketReaper</a></h4>
-      <p><b>Lumina:</b> Full-stack AI photo enhancement platform orchestrating <b>3 models</b> (<code>LLaMA-3</code>, <code>BLIP</code>, <code>ESRGAN</code>) with Cloudinary persistence & telemetry.</p>
-      <p><b>PacketReaper:</b> Linux network security & MITM utility with <b>full-duplex ARP spoofing</b>, automated IP forwarding/NAT, and MAC vendor lookup.</p>
-      <p><code>TypeScript</code> <code>React</code> <code>AI Pipelines</code> <code>Linux Networking</code></p>
+      <p><b>Lumina:</b> AI photo enhancer combining <b>3 AI models</b> with cloud storage.<br/>
+      <b>PacketReaper:</b> Linux network tool for live device discovery and traffic analysis.</p>
+      <p><code>TypeScript</code> <code>React</code> <code>AI</code> <code>Linux</code></p>
     </td>
   </tr>
 </table>
@@ -76,10 +60,9 @@ Building live algorithmic trading engines, low-latency system utilities, and ML-
 
 ### 🔨 What I'm Building Now
 
-> **[QuantLab](https://github.com/Ugochi56/QuantLab)** — Modular Python research toolkit for US large-cap (`S&P 100`) equities with incremental per-ticker Parquet caching and pluggable data providers.  
-> **Active roadmap:** `sim/` *(Monte Carlo)* · `risk/` *(VaR / CVaR)* · `optimize/` *(Portfolio Optimization)* · `options/` *(Black-Scholes & Greeks)*
+> **[QuantLab](https://github.com/Ugochi56/QuantLab)** — Python toolkit for researching `S&P 100` stocks with fast local data caching. Next up: simulations, risk metrics, portfolio optimization, and options pricing.
 
-> **NEXUS *(Private Production)*** — Live `XAU/USD` multi-regime execution, walk-forward retraining, and prop-firm drawdown engineering. *Architecture walkthrough available upon request.*
+> **NEXUS *(Private Production)*** — Live automated gold trading platform running in production. *Demo / walkthrough available on request.*
 
 ---
 
